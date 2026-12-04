@@ -1,19 +1,20 @@
-# :earth_americas: GDP dashboard template
+# CODE X : 비밀요원 암호 해독 프로젝트
 
-A simple Streamlit app showing the GDP of different countries in the world.
+초등학교 5학년 수학 「규칙과 대응」을 세 가지 미션으로 학습하는 Streamlit 웹 앱입니다.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-dashboard-template.streamlit.app/)
+## 실행하기
 
-### How to run it on your own machine
+Python 환경에서 의존성을 설치하고 앱을 실행합니다.
 
-1. Install the requirements
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+## 미션
 
-2. Run the app
+1. **암호 기록의 규칙 찾기** — 대응표의 빈칸을 채우고 규칙을 문장으로 설명합니다.
+2. **암호기계의 원리 해독** — 입력값과 출력값을 모아 식을 만들고 새 입력값으로 검증합니다.
+3. **나만의 암호 설계** — 연산 규칙과 입력값을 정해 암호표를 만들고 SVG 이미지로 저장합니다.
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+미션 진행 정보는 Streamlit 세션 상태에 저장됩니다. 브라우저 새로고침으로 새 세션이 시작되면 진행 정보가 초기화될 수 있습니다.
